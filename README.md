@@ -1,15 +1,26 @@
 # Paystack Skills Collection
 
-A comprehensive collection of modular AI agent skills for integrating [Paystack](https://paystack.com) payments into TypeScript/JavaScript applications.
+> **24 modular AI agent skills for [Paystack](https://paystack.com) payment integration** — TypeScript, Node.js, and Next.js ready.
 
-Each skill covers a specific part of the Paystack API, making it easy to install only what you need.
+Build payment systems, invoicing, subscriptions, marketplaces, and more with production-ready Paystack API patterns. Each skill teaches your AI coding agent exactly how to integrate a specific part of the Paystack API — type-safe, tested, and ready to ship.
 
-## Installation
+[![Skills](https://img.shields.io/badge/skills.sh-24_skills-blue)](https://skills.sh)
+[![Paystack](https://img.shields.io/badge/Paystack-API-green)](https://paystack.com)
+[![TypeScript](https://img.shields.io/badge/TypeScript-Ready-3178C6)](https://www.typescriptlang.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Install individual skills with the `skills` CLI:
+## Why Use Paystack Skills?
+
+- **Modular** — Install only the skills you need, not a monolithic guide
+- **Type-safe** — Full TypeScript support with generics and typed responses
+- **Production-ready** — Battle-tested patterns with error handling and security
+- **AI-powered** — Designed for AI coding agents (GitHub Copilot, Cursor, etc.)
+- **Comprehensive** — 24 skills covering every Paystack API endpoint
+
+## Quick Start
 
 ```bash
-# Install all skills at once
+# Install all 24 skills at once
 npx skills add rexedge/paystack --all
 
 # Install a specific skill
@@ -21,34 +32,78 @@ npx skills add rexedge/paystack -s paystack-setup paystack-webhooks paystack-cha
 
 ## Available Skills
 
+### Core
+
 | Skill | Description |
 | --- | --- |
-| [paystack-setup](skills/paystack-setup/) | API client setup, environment config, TypeScript helpers |
-| [paystack-transactions](skills/paystack-transactions/) | Initialize, verify, list, fetch, charge authorizations, export |
-| [paystack-webhooks](skills/paystack-webhooks/) | Webhook signature validation, event handling, IP whitelisting |
-| [paystack-charges](skills/paystack-charges/) | Direct Charge API — card, bank, USSD, mobile money |
-| [paystack-customers](skills/paystack-customers/) | Customer management, validation, risk actions |
-| [paystack-plans](skills/paystack-plans/) | Payment plan creation and management |
-| [paystack-subscriptions](skills/paystack-subscriptions/) | Subscription lifecycle management |
-| [paystack-transfers](skills/paystack-transfers/) | Single and bulk money transfers |
-| [paystack-transfer-recipients](skills/paystack-transfer-recipients/) | Transfer recipient/beneficiary management |
-| [paystack-refunds](skills/paystack-refunds/) | Transaction refunds |
-| [paystack-dedicated-accounts](skills/paystack-dedicated-accounts/) | Dedicated Virtual Accounts (DVA) |
-| [paystack-subaccounts](skills/paystack-subaccounts/) | Subaccount management for split payments |
-| [paystack-splits](skills/paystack-splits/) | Transaction split configurations |
-| [paystack-payment-pages](skills/paystack-payment-pages/) | Hosted payment page management |
-| [paystack-disputes](skills/paystack-disputes/) | Dispute/chargeback management |
-| [paystack-settlements](skills/paystack-settlements/) | Settlement tracking |
-| [paystack-verification](skills/paystack-verification/) | Bank account and card BIN verification |
-| [paystack-payment-requests](skills/paystack-payment-requests/) | Invoice/payment request management |
-| [paystack-products](skills/paystack-products/) | Product catalog management |
-| [paystack-terminal](skills/paystack-terminal/) | Paystack Terminal (POS) integration |
-| [paystack-apple-pay](skills/paystack-apple-pay/) | Apple Pay domain registration |
-| [paystack-integration](skills/paystack-integration/) | Integration settings management |
-| [paystack-miscellaneous](skills/paystack-miscellaneous/) | Banks list, countries, states (AVS) |
-| [paystack-testing](skills/paystack-testing/) | Test mode setup, test cards, webhook testing, integration tests |
+| [paystack-setup](skills/paystack-setup/) | API client setup, environment config, TypeScript helpers, `paystackRequest<T>()` wrapper |
+| [paystack-webhooks](skills/paystack-webhooks/) | HMAC SHA512 signature validation, event handling, IP whitelisting, retry policy |
+| [paystack-testing](skills/paystack-testing/) | Test mode setup, test card numbers, webhook testing, integration test patterns |
 
-## Paystack API Fundamentals
+### Payments
+
+| Skill | Description |
+| --- | --- |
+| [paystack-transactions](skills/paystack-transactions/) | Initialize, verify, list, fetch, charge authorizations, timeline, totals, export |
+| [paystack-charges](skills/paystack-charges/) | Direct Charge API — card, bank, USSD, mobile money, QR, EFT |
+| [paystack-payment-pages](skills/paystack-payment-pages/) | Hosted payment pages — fixed/flexible amounts, subscriptions, products |
+| [paystack-payment-requests](skills/paystack-payment-requests/) | Invoicing — line items, taxes, due dates, draft mode, email notifications |
+| [paystack-apple-pay](skills/paystack-apple-pay/) | Apple Pay domain registration and management |
+
+### Customers & Products
+
+| Skill | Description |
+| --- | --- |
+| [paystack-customers](skills/paystack-customers/) | Customer CRUD, identity validation, whitelist/blacklist, direct debit |
+| [paystack-products](skills/paystack-products/) | Product catalog — stock tracking, pricing, payment page integration |
+| [paystack-verification](skills/paystack-verification/) | Bank account resolution, account validation, card BIN lookup |
+
+### Subscriptions & Plans
+
+| Skill | Description |
+| --- | --- |
+| [paystack-plans](skills/paystack-plans/) | Payment plans — daily, weekly, monthly, quarterly, biannually, annually |
+| [paystack-subscriptions](skills/paystack-subscriptions/) | Subscription lifecycle — create, enable, disable, card update links |
+
+### Transfers & Payouts
+
+| Skill | Description |
+| --- | --- |
+| [paystack-transfers](skills/paystack-transfers/) | Single and bulk money transfers, OTP finalization, verify |
+| [paystack-transfer-recipients](skills/paystack-transfer-recipients/) | Recipient management — NUBAN, GHIPSS, mobile money, BASA |
+| [paystack-refunds](skills/paystack-refunds/) | Full and partial refunds, retry with bank details |
+
+### Marketplace & Splits
+
+| Skill | Description |
+| --- | --- |
+| [paystack-subaccounts](skills/paystack-subaccounts/) | Subaccount management — settlement schedules, marketplace payouts |
+| [paystack-splits](skills/paystack-splits/) | Transaction splits — percentage/flat, multi-party revenue sharing |
+| [paystack-dedicated-accounts](skills/paystack-dedicated-accounts/) | Dedicated Virtual Accounts (DVA) — Wema Bank, Access Bank |
+
+### Operations
+
+| Skill | Description |
+| --- | --- |
+| [paystack-disputes](skills/paystack-disputes/) | Dispute/chargeback management — evidence, resolution workflows |
+| [paystack-settlements](skills/paystack-settlements/) | Settlement tracking and reconciliation |
+| [paystack-terminal](skills/paystack-terminal/) | Paystack Terminal (POS) — send events, commission devices |
+| [paystack-integration](skills/paystack-integration/) | Integration settings — payment session timeout |
+| [paystack-miscellaneous](skills/paystack-miscellaneous/) | Banks list, countries, states (AVS), bank code lookup |
+
+## Use Cases
+
+These skills help your AI agent build:
+
+- **E-commerce checkout** — Transactions + Webhooks + Customers
+- **SaaS billing** — Plans + Subscriptions + Payment Pages
+- **Marketplace payments** — Subaccounts + Splits + Transfers
+- **Invoicing system** — Payment Requests + Customers + Webhooks
+- **POS integration** — Terminal + Transactions + Settlements
+- **KYC verification** — Verification + Customers + Dedicated Accounts
+- **Payout system** — Transfer Recipients + Transfers + Settlements
+
+## Paystack API Reference
 
 | Property | Value |
 | --- | --- |
@@ -56,7 +111,29 @@ npx skills add rexedge/paystack -s paystack-setup paystack-webhooks paystack-cha
 | Auth Header | `Authorization: Bearer SECRET_KEY` |
 | Content Type | `application/json` |
 | Amount Unit | Subunit of currency (kobo for NGN, pesewas for GHS, cents for USD/ZAR/KES) |
-| Amount Conversion | Multiply display amount by 100 |
+| Amount Conversion | Multiply display amount × 100 |
+
+## Supported Countries & Currencies
+
+| Country | Currency | Code |
+| --- | --- | --- |
+| Nigeria | Nigerian Naira | NGN |
+| Ghana | Ghanaian Cedi | GHS |
+| South Africa | South African Rand | ZAR |
+| Kenya | Kenyan Shilling | KES |
+| United States | US Dollar | USD |
+
+## Quick Links
+
+- [Paystack API Documentation](https://paystack.com/docs/api)
+- [Paystack Dashboard](https://dashboard.paystack.com)
+- [Skills Registry](https://skills.sh)
+- [Report an Issue](https://github.com/rexedge/paystack/issues)
+- [Discussions](https://github.com/rexedge/paystack/discussions)
+
+## Contributing
+
+Found an issue or want to improve a skill? [Open an issue](https://github.com/rexedge/paystack/issues) or submit a pull request.
 
 ## License
 

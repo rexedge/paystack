@@ -1,0 +1,35 @@
+{
+  "name": "paystack-skills",
+  "version": "1.0.0",
+  "description": "24 modular AI agent skills for Paystack payment integration — TypeScript, Node.js, Next.js. Transactions, webhooks, subscriptions, transfers, marketplace splits, and more.",
+  "keywords": [
+    "paystack",
+    "paystack-api",
+    "payment-gateway",
+    "typescript",
+    "nodejs",
+    "nextjs",
+    "ai-skills",
+    "agent-skills",
+    "payment-integration",
+    "fintech",
+    "africa-payments",
+    "naira",
+    "subscriptions",
+    "webhooks",
+    "transactions",
+    "transfers",
+    "marketplace",
+    "split-payments"
+  ],
+  "homepage": "https://rexedge.github.io/paystack/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rexedge/paystack.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rexedge/paystack/issues"
+  },
+  "author": "rexedge",
+  "license": "MIT"
+}
