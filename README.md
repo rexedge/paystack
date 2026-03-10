@@ -1,12 +1,13 @@
-# Paystack Skills Collection
+# Paystack Agent Skills: Automate Fintech Payments
 
-> **24 modular AI agent skills for [Paystack](https://paystack.com) payment integration** — TypeScript, Node.js, and Next.js ready.
+> **24 AI agent skills for [Paystack API integration](https://paystack.com/docs/api)** — automate transactions, webhooks, subscriptions, transfers, and marketplace splits in TypeScript, Node.js, and Next.js.
 
-Build payment systems, invoicing, subscriptions, marketplaces, and more with production-ready Paystack API patterns. Each skill teaches your AI coding agent exactly how to integrate a specific part of the Paystack API — type-safe, tested, and ready to ship.
+Paystack Agent Skills are production-ready, type-safe **automated payment agent** patterns that teach GitHub Copilot, Cursor, and other AI coding agents how to integrate every Paystack API endpoint. Install with a single command and build fintech workflows, e-commerce checkouts, SaaS billing, and payout systems instantly. These Paystack developer tools cover 24 endpoints — from initializing transactions to managing marketplace splits.
 
 [![Skills](https://img.shields.io/badge/skills.sh-24_skills-blue)](https://skills.sh)
 [![Paystack](https://img.shields.io/badge/Paystack-API-green)](https://paystack.com)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Ready-3178C6)](https://www.typescriptlang.org/)
+[![npm](https://img.shields.io/npm/v/paystack-skills)](https://www.npmjs.com/package/paystack-skills)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## Why Use Paystack Skills?
@@ -125,15 +126,21 @@ These skills help your AI agent build:
 
 ## Quick Links
 
-- [Paystack API Documentation](https://paystack.com/docs/api)
+- [Official Paystack API Documentation](https://paystack.com/docs/api)
 - [Paystack Dashboard](https://dashboard.paystack.com)
-- [Skills Registry](https://skills.sh)
-- [Report an Issue](https://github.com/rexedge/paystack/issues)
-- [Discussions](https://github.com/rexedge/paystack/discussions)
+- [Paystack Skills on npm](https://www.npmjs.com/package/paystack-skills)
+- [Paystack Skills GitHub Pages](https://rexedge.github.io/paystack/)
+- [Skills.sh Open Agent Skills Ecosystem](https://skills.sh)
+- [Report an Issue with Paystack Skills](https://github.com/rexedge/paystack/issues)
+- [Community Discussions for Paystack Skills](https://github.com/rexedge/paystack/discussions)
+
+## Related Projects
+
+- [Interswitch Agent Skills](https://github.com/rexedge/interswitch) — 18 AI agent skills for Interswitch API integration (Web Checkout, Quickteller, wallets, transfers, VAS)
 
 ## Contributing
 
-Found an issue or want to improve a skill? [Open an issue](https://github.com/rexedge/paystack/issues) or submit a pull request.
+Found an issue or want to improve a Paystack skill? [Report a bug or suggest a feature](https://github.com/rexedge/paystack/issues) or [submit a pull request](https://github.com/rexedge/paystack/pulls).
 
 ## License
 
